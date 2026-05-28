@@ -1,0 +1,336 @@
+/* ============================================================================
+   📱 RESPONSIVE DESIGN - التصميم المتجاوب
+   ============================================================================ */
+
+/* ============================================================================
+   MOBILE FIRST APPROACH (أقل من 640px)
+   ============================================================================ */
+
+@media (max-width: 639px) {
+  /* Spacing adjustments */
+  .section-padding {
+    padding: 2rem 1rem !important;
+  }
+
+  .container-responsive {
+    padding: 0 1rem !important;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: 1.75rem !important;
+    line-height: 1.2 !important;
+  }
+
+  h2 {
+    font-size: 1.5rem !important;
+  }
+
+  h3 {
+    font-size: 1.25rem !important;
+  }
+
+  h4 {
+    font-size: 1.125rem !important;
+  }
+
+  /* Grid adjustments */
+  .grid-cols-2,
+  .grid-cols-3,
+  .grid-cols-4 {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Flex direction */
+  .flex-row-reverse {
+    flex-direction: column-reverse !important;
+  }
+
+  /* Modal adjustments */
+  .modal-container {
+    max-width: 95vw !important;
+    margin: 1rem !important;
+  }
+
+  /* Button sizes */
+  .btn-large {
+    padding: 0.75rem 1rem !important;
+    font-size: 0.875rem !important;
+  }
+
+  /* Card padding */
+  .card-padding {
+    padding: 1rem !important;
+  }
+
+  /* Hide desktop only elements */
+  .desktop-only {
+    display: none !important;
+  }
+
+  /* Show mobile only elements */
+  .mobile-only {
+    display: block !important;
+  }
+}
+
+/* ============================================================================
+   TABLET SCREENS (640px - 1023px)
+   ============================================================================ */
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Spacing */
+  .section-padding {
+    padding: 3rem 1.5rem !important;
+  }
+
+  .container-responsive {
+    padding: 0 1.5rem !important;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: 2.25rem !important;
+  }
+
+  h2 {
+    font-size: 1.875rem !important;
+  }
+
+  /* Grid adjustments */
+  .grid-cols-3,
+  .grid-cols-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Hide tablet elements */
+  .tablet-hide {
+    display: none !important;
+  }
+
+  /* Show tablet only elements */
+  .tablet-only {
+    display: block !important;
+  }
+}
+
+/* ============================================================================
+   LAPTOP SCREENS (1024px and above)
+   ============================================================================ */
+
+@media (min-width: 1024px) {
+  /* Default styles for laptop */
+
+  /* Hide mobile elements */
+  .mobile-only {
+    display: none !important;
+  }
+
+  /* Show desktop elements */
+  .desktop-only {
+    display: block !important;
+  }
+}
+
+/* ============================================================================
+   EXTRA LARGE SCREENS (1440px and above)
+   ============================================================================ */
+
+@media (min-width: 1440px) {
+  .container-responsive {
+    max-width: 1320px !important;
+  }
+
+  /* Extra spacing for large screens */
+  .section-padding-xl {
+    padding: 5rem 2rem !important;
+  }
+}
+
+/* ============================================================================
+   LANDSCAPE ORIENTATION
+   ============================================================================ */
+
+@media (orientation: landscape) and (max-height: 500px) {
+  body {
+    overflow-y: auto;
+  }
+
+  .navbar {
+    height: auto;
+    padding: 0.5rem 0;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding: 1rem 0;
+  }
+}
+
+/* ============================================================================
+   HIGH DPI SCREENS
+   ============================================================================ */
+
+@media (min-device-pixel-ratio: 2),
+  (min-resolution: 192dpi) {
+  /* Optimize for retina displays */
+  img {
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+/* ============================================================================
+   ACCESSIBILITY - HIGH CONTRAST MODE
+   ============================================================================ */
+
+@media (prefers-contrast: more) {
+  * {
+    border-width: 2px !important;
+  }
+
+  a {
+    text-decoration: underline !important;
+  }
+
+  button {
+    font-weight: 700 !important;
+  }
+}
+
+/* ============================================================================
+   DARK MODE PREFERENCE
+   ============================================================================ */
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #0f1419;
+    color: #f0f0f0;
+  }
+
+  .bg-light {
+    background-color: #1a1f2e !important;
+  }
+
+  .text-dark {
+    color: #f0f0f0 !important;
+  }
+
+  .border-light {
+    border-color: #2a2f3e !important;
+  }
+}
+
+/* ============================================================================
+   LIGHT MODE PREFERENCE (Explicit)
+   ============================================================================ */
+
+@media (prefers-color-scheme: light) {
+  body {
+    background-color: #fffef9;
+    color: #2a2f3e;
+  }
+}
+
+/* ============================================================================
+   TOUCH DEVICES
+   ============================================================================ */
+
+@media (hover: none) and (pointer: coarse) {
+  /* Increase tap target size */
+  button,
+  a,
+  input[type='checkbox'],
+  input[type='radio'] {
+    min-width: 48px;
+    min-height: 48px;
+  }
+
+  /* Remove hover effects */
+  button:hover,
+  a:hover {
+    text-decoration: none;
+  }
+
+  /* Add touch-friendly spacing */
+  .card {
+    margin-bottom: 1rem;
+  }
+}
+
+/* ============================================================================
+   NON-TOUCH DEVICES
+   ============================================================================ */
+
+@media (hover: hover) and (pointer: fine) {
+  /* Pointer-specific styles */
+  button {
+    cursor: pointer;
+  }
+
+  a {
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-bottom 0.2s ease;
+  }
+
+  a:hover {
+    border-bottom-color: currentColor;
+  }
+}
+
+/* ============================================================================
+   PRINT MEDIA
+   ============================================================================ */
+
+@media print {
+  * {
+    background: transparent !important;
+    color: black !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  a,
+  a:visited {
+    text-decoration: underline;
+    color: blue;
+  }
+
+  a[href]:after {
+    content: " (" attr(href) ")";
+  }
+
+  img {
+    max-width: 100% !important;
+    page-break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    page-break-after: avoid;
+    page-break-inside: avoid;
+  }
+
+  p {
+    orphans: 3;
+    widows: 3;
+    page-break-inside: avoid;
+  }
+
+  .no-print,
+  .navbar,
+  .footer,
+  button,
+  .btn {
+    display: none !important;
+  }
+}

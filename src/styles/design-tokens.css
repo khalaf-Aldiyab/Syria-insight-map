@@ -1,0 +1,604 @@
+/* ============================================================================
+   🎨 SYRIAN DESIGN SYSTEM - Design Tokens
+   منصة دف - نظام التصميم السوري المعاصر
+   ============================================================================ */
+
+/* ============================================================================
+   IMPORTS - استيراد الخطوط العربية (يجب أن تكون في البداية)
+   ============================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lateef:wght@400;700&display=swap');
+
+:root {
+  /* ========================================================================
+     1. PRIMARY COLORS - الألوان الأساسية
+     ======================================================================== */
+
+  /* Olive - الأخضر الزيتوني (من شجرة الزيتون المباركة) */
+  --olive-900: #3A4D1A;
+  --olive-800: #4A5D23;
+  --olive-700: #5A6D2F;
+  --olive-600: #6B7C3F; /* Primary */
+  --olive-500: #7B8C4F;
+  --olive-400: #8B9C5F;
+  --olive-300: #9BAC7F;
+  --olive-200: #C4D0A8;
+  --olive-100: #E8EBE0;
+  --olive-50: #F5F7F0;
+
+  /* Earth - البني الترابي (من أرض سوريا الخصبة) */
+  --earth-900: #3C2D1E;
+  --earth-800: #4C3D2E;
+  --earth-700: #5C4D3E;
+  --earth-600: #6C5D47; /* Primary */
+  --earth-500: #8B6F47;
+  --earth-400: #A58B6A;
+  --earth-300: #C4A572;
+  --earth-200: #D9C8A8;
+  --earth-100: #F0EBE0;
+  --earth-50: #F9F7F0;
+
+  /* Wheat - الذهبي القمحي (من حقول القمح السورية) */
+  --wheat-900: #8B5A0B;
+  --wheat-800: #A66A1B;
+  --wheat-700: #C17A2B;
+  --wheat-600: #D68A3B; /* Primary */
+  --wheat-500: #E8AA5B;
+  --wheat-400: #F0BA7B;
+  --wheat-300: #F5CC8E;
+  --wheat-200: #F9DDB8;
+  --wheat-100: #FDF0DC;
+  --wheat-50: #FFFBF4;
+
+  /* Sky - الأزرق السماوي (من نهر بردى والسماء الصافية) */
+  --sky-900: #1A3A4F;
+  --sky-800: #2A4A5F;
+  --sky-700: #3A5A7F;
+  --sky-600: #4A6A8F; /* Primary */
+  --sky-500: #5A7A9F;
+  --sky-400: #7A9ABF;
+  --sky-300: #9ABADF;
+  --sky-200: #BAD0EF;
+  --sky-100: #DAE8F7;
+  --sky-50: #F0F7FC;
+
+  /* ========================================================================
+     2. SEMANTIC COLORS - الألوان الدلالية
+     ======================================================================== */
+
+  /* Success - النجاح والنمو */
+  --success-600: #059669;
+  --success-500: #10B981;
+  --success-400: #34D399;
+  --success-100: #D1FAE5;
+  --success-50: #F0FDF4;
+
+  /* Warning - التحذيرات المعتدلة */
+  --warning-600: #D97706;
+  --warning-500: #F59E0B;
+  --warning-400: #FBBF24;
+  --warning-100: #FEF3C7;
+  --warning-50: #FFFBEB;
+
+  /* Error - الأحمر الرماني */
+  --error-600: #B82F2F;
+  --error-500: #C44536;
+  --error-400: #DC6A5B;
+  --error-100: #FCE7E4;
+  --error-50: #FEF2F1;
+
+  /* Info - المعلومات */
+  --info-600: #4A6A8F;
+  --info-500: #5A7A9F;
+  --info-400: #7A9ABF;
+  --info-100: #DAE8F7;
+  --info-50: #F0F7FC;
+
+  /* ========================================================================
+     3. SPECIAL COLORS - الألوان الخاصة
+     ======================================================================== */
+
+  /* Damascus Ceramic */
+  --damascus-blue: #1B4B6B;
+  --damascus-turquoise: #4FA5A5;
+
+  /* Brocade */
+  --brocade-purple: #6B4173;
+  --brocade-burgundy: #862633;
+  --brocade-emerald: #2D5D4F;
+
+  /* Mosaic */
+  --mosaic-navy: #1E3A5F;
+  --mosaic-coral: #E06C5C;
+  --mosaic-mint: #88BFA3;
+
+  /* ========================================================================
+     4. NEUTRAL COLORS - الألوان المحايدة
+     ======================================================================== */
+
+  --neutral-950: #0F1419;
+  --neutral-900: #1A1F2E;
+  --neutral-800: #2A2F3E;
+  --neutral-700: #3A3F4E;
+  --neutral-600: #5A5F6E;
+  --neutral-500: #7A7F8E;
+  --neutral-400: #9A9FAE;
+  --neutral-300: #BABFCE;
+  --neutral-200: #DADFEE;
+  --neutral-100: #E8EDF7;
+  --neutral-50: #F5F7FA;
+
+  /* ========================================================================
+     5. BACKGROUNDS - الخلفيات
+     ======================================================================== */
+
+  --bg-primary: #FFFEF9;
+  --bg-secondary: #F9F7F0;
+  --bg-tertiary: #F0EBE0;
+  --bg-overlay: rgba(107, 124, 63, 0.05);
+
+  /* ========================================================================
+     6. TEXT COLORS - ألوان النصوص
+     ======================================================================== */
+
+  --text-primary: #2A2F3E;
+  --text-secondary: #5A5F6E;
+  --text-tertiary: #7A7F8E;
+  --text-inverse: #FFFEF9;
+  --text-disabled: #BABFCE;
+
+  /* ========================================================================
+     7. TYPOGRAPHY - الخطوط
+     ======================================================================== */
+
+  --font-display: 'Amiri', serif;
+  --font-heading: 'Cairo', sans-serif;
+  --font-body: 'Tajawal', sans-serif;
+  --font-decorative: 'Lateef', serif;
+
+  /* Font Sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+
+  /* Line Heights */
+  --leading-tight: 1.3;
+  --leading-snug: 1.5;
+  --leading-normal: 1.7;
+  --leading-relaxed: 2;
+  --leading-loose: 2.3;
+
+  /* Letter Spacing */
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+
+  /* ========================================================================
+     8. SHADOWS - الظلال
+     ======================================================================== */
+
+  --shadow-xs: 0 1px 2px rgba(107, 124, 63, 0.05);
+  --shadow-sm: 0 2px 4px rgba(107, 124, 63, 0.08);
+  --shadow-md: 0 4px 8px rgba(107, 124, 63, 0.12);
+  --shadow-lg: 0 8px 16px rgba(107, 124, 63, 0.15);
+  --shadow-xl: 0 12px 24px rgba(107, 124, 63, 0.18);
+  --shadow-2xl: 0 20px 40px rgba(107, 124, 63, 0.25);
+
+  /* Glow Effects */
+  --glow-olive: 0 0 20px rgba(107, 124, 63, 0.3);
+  --glow-wheat: 0 0 20px rgba(232, 170, 91, 0.4);
+  --glow-emerald: 0 0 20px rgba(16, 185, 129, 0.3);
+  --glow-sky: 0 0 20px rgba(74, 106, 143, 0.3);
+
+  /* Inner Shadows */
+  --shadow-inset: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+  --shadow-inset-lg: inset 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  /* ========================================================================
+     9. BORDERS - الحدود
+     ======================================================================== */
+
+  --border-thin: 1px;
+  --border-medium: 2px;
+  --border-thick: 3px;
+  --border-heavy: 4px;
+
+  /* Border Radius */
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* ========================================================================
+     10. SPACING - المسافات
+     ======================================================================== */
+
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ========================================================================
+     11. ANIMATIONS - الأنيميشن
+     ======================================================================== */
+
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+  --duration-slower: 800ms;
+
+  /* ========================================================================
+     12. GRADIENTS - التدرجات
+     ======================================================================== */
+
+  --gradient-sunset: linear-gradient(135deg, var(--wheat-500) 0%, var(--error-400) 50%, var(--brocade-purple) 100%);
+  --gradient-olive-grove: linear-gradient(180deg, var(--olive-800) 0%, var(--olive-600) 50%, var(--olive-400) 100%);
+  --gradient-wheat-field: linear-gradient(90deg, var(--wheat-700) 0%, var(--wheat-500) 50%, var(--wheat-300) 100%);
+  --gradient-damascus: linear-gradient(135deg, var(--damascus-blue) 0%, var(--sky-600) 50%, var(--damascus-turquoise) 100%);
+  --gradient-earth-sky: linear-gradient(to bottom, var(--sky-100) 0%, var(--bg-primary) 50%, var(--earth-100) 100%);
+  --gradient-subtle: linear-gradient(135deg, var(--bg-primary) 0%, var(--olive-50) 50%, var(--wheat-50) 100%);
+}
+
+/* ============================================================================
+   UTILITY CLASSES - فئات مساعدة
+   ============================================================================ */
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-8);
+}
+
+/* Text Utilities */
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-tertiary {
+  color: var(--text-tertiary);
+}
+
+.text-inverse {
+  color: var(--text-inverse);
+}
+
+.text-disabled {
+  color: var(--text-disabled);
+}
+
+/* Headings */
+.heading-primary {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: 700;
+  color: var(--olive-800);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-wide);
+}
+
+.heading-secondary {
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--olive-700);
+  line-height: var(--leading-snug);
+}
+
+.heading-tertiary {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--earth-700);
+  line-height: var(--leading-snug);
+}
+
+/* Body Text */
+.body-text {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 400;
+  color: var(--text-primary);
+  line-height: var(--leading-normal);
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.body-text-secondary {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+}
+
+/* Decorative Text */
+.text-calligraphic {
+  font-family: var(--font-decorative);
+  font-size: var(--text-2xl);
+  font-weight: 400;
+  color: var(--damascus-blue);
+  line-height: var(--leading-loose);
+  font-style: italic;
+}
+
+/* Stats */
+.text-stat {
+  font-family: var(--font-heading);
+  font-size: var(--text-5xl);
+  font-weight: 900;
+  color: var(--wheat-600);
+  line-height: 1;
+  letter-spacing: var(--tracking-tight);
+}
+
+/* Shadow Utilities */
+.shadow-xs {
+  box-shadow: var(--shadow-xs);
+}
+
+.shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+
+.shadow-md {
+  box-shadow: var(--shadow-md);
+}
+
+.shadow-lg {
+  box-shadow: var(--shadow-lg);
+}
+
+.shadow-xl {
+  box-shadow: var(--shadow-xl);
+}
+
+.shadow-2xl {
+  box-shadow: var(--shadow-2xl);
+}
+
+/* Gradient Utilities */
+.gradient-sunset {
+  background: var(--gradient-sunset);
+}
+
+.gradient-olive-grove {
+  background: var(--gradient-olive-grove);
+}
+
+.gradient-wheat-field {
+  background: var(--gradient-wheat-field);
+}
+
+.gradient-damascus {
+  background: var(--gradient-damascus);
+}
+
+.gradient-earth-sky {
+  background: var(--gradient-earth-sky);
+}
+
+.gradient-subtle {
+  background: var(--gradient-subtle);
+}
+
+/* Rounded Utilities */
+.rounded-none {
+  border-radius: var(--radius-none);
+}
+
+.rounded-sm {
+  border-radius: var(--radius-sm);
+}
+
+.rounded-md {
+  border-radius: var(--radius-md);
+}
+
+.rounded-lg {
+  border-radius: var(--radius-lg);
+}
+
+.rounded-xl {
+  border-radius: var(--radius-xl);
+}
+
+.rounded-2xl {
+  border-radius: var(--radius-2xl);
+}
+
+.rounded-full {
+  border-radius: var(--radius-full);
+}
+
+/* Display & Layout */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-1 {
+  gap: var(--space-1);
+}
+
+.gap-2 {
+  gap: var(--space-2);
+}
+
+.gap-3 {
+  gap: var(--space-3);
+}
+
+.gap-4 {
+  gap: var(--space-4);
+}
+
+.gap-6 {
+  gap: var(--space-6);
+}
+
+.gap-8 {
+  gap: var(--space-8);
+}
+
+/* Padding */
+.p-4 {
+  padding: var(--space-4);
+}
+
+.p-6 {
+  padding: var(--space-6);
+}
+
+.p-8 {
+  padding: var(--space-8);
+}
+
+.px-4 {
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+.px-6 {
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+}
+
+.py-4 {
+  padding-top: var(--space-4);
+  padding-bottom: var(--space-4);
+}
+
+.py-6 {
+  padding-top: var(--space-6);
+  padding-bottom: var(--space-6);
+}
+
+.py-8 {
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-8);
+}
+
+/* Margin */
+.mb-4 {
+  margin-bottom: var(--space-4);
+}
+
+.mb-6 {
+  margin-bottom: var(--space-6);
+}
+
+.mb-8 {
+  margin-bottom: var(--space-8);
+}
+
+.mt-4 {
+  margin-top: var(--space-4);
+}
+
+.mt-6 {
+  margin-top: var(--space-6);
+}
+
+.mt-8 {
+  margin-top: var(--space-8);
+}
+
+/* Opacity */
+.opacity-50 {
+  opacity: 0.5;
+}
+
+.opacity-75 {
+  opacity: 0.75;
+}
+
+.opacity-0 {
+  opacity: 0;
+}
+
+/* Transitions */
+.transition-all {
+  transition: all var(--duration-normal) var(--ease-in-out);
+}
+
+.transition-colors {
+  transition: background-color var(--duration-normal), color var(--duration-normal);
+}
+
+/* Cursor */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.cursor-not-allowed {
+  cursor: not-allowed;
+}
+
+/* Select */
+.select-none {
+  user-select: none;
+}
+
+/* Overflow */
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.overflow-auto {
+  overflow: auto;
+}

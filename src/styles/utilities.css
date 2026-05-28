@@ -1,0 +1,430 @@
+/* ============================================================================
+   🎨 TAILWIND UTILITIES - CSS Classes for Components
+   ============================================================================ */
+
+/* ============================================================================
+   TEXT GRADIENTS
+   ============================================================================ */
+
+.text-gradient {
+  @apply bg-gradient-to-r from-olive-600 via-wheat-600 to-earth-600 bg-clip-text text-transparent;
+}
+
+.text-gradient-warm {
+  @apply bg-gradient-to-r from-wheat-500 via-earth-600 to-olive-700 bg-clip-text text-transparent;
+}
+
+.text-gradient-cool {
+  @apply bg-gradient-to-r from-sky-600 via-sky-500 to-sky-400 bg-clip-text text-transparent;
+}
+
+/* ============================================================================
+   SURFACE & BACKGROUND UTILITIES
+   ============================================================================ */
+
+.surface-primary {
+  @apply bg-white dark:bg-neutral-900;
+}
+
+.surface-secondary {
+  @apply bg-neutral-50 dark:bg-neutral-800;
+}
+
+.surface-card {
+  @apply bg-white dark:bg-neutral-800 rounded-xl shadow-md border border-neutral-200 dark:border-neutral-700;
+}
+
+.surface-glass {
+  @apply bg-white/80 dark:bg-neutral-900/80 backdrop-blur-md border border-neutral-200/50 dark:border-neutral-700/50;
+}
+
+/* ============================================================================
+   COLOR ALIASES FOR COMPONENTS
+   ============================================================================ */
+
+/* Semantic Colors */
+.accent-gold {
+  @apply text-wheat-600;
+}
+
+.accent-gold-bg {
+  @apply bg-wheat-50 dark:bg-wheat-900/20;
+}
+
+.accent-cyan {
+  @apply text-sky-500;
+}
+
+.accent-cyan-bg {
+  @apply bg-sky-50 dark:bg-sky-900/20;
+}
+
+.secondary-emerald {
+  @apply text-brocade-emerald;
+}
+
+.secondary-emerald-bg {
+  @apply bg-brocade-emerald/10;
+}
+
+.primary-olive {
+  @apply text-olive-600;
+}
+
+.primary-olive-bg {
+  @apply bg-olive-50 dark:bg-olive-900/20;
+}
+
+.text-primary {
+  @apply text-text-primary dark:text-neutral-100;
+}
+
+.text-secondary {
+  @apply text-text-secondary dark:text-neutral-400;
+}
+
+.text-tertiary {
+  @apply text-text-tertiary dark:text-neutral-500;
+}
+
+/* ============================================================================
+   CONTAINER UTILITIES
+   ============================================================================ */
+
+.container-responsive {
+  @apply w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.container-tight {
+  @apply w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.container-wide {
+  @apply w-full max-w-full mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* ============================================================================
+   FLEX & GRID UTILITIES
+   ============================================================================ */
+
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.flex-between {
+  @apply flex items-center justify-between;
+}
+
+.flex-col-center {
+  @apply flex flex-col items-center justify-center;
+}
+
+.grid-auto {
+  @apply grid auto-cols-max auto-rows-max;
+}
+
+/* ============================================================================
+   SPACING UTILITIES
+   ============================================================================ */
+
+.section-padding {
+  @apply py-12 sm:py-16 md:py-20 lg:py-24;
+}
+
+.section-padding-lg {
+  @apply py-20 sm:py-24 md:py-28 lg:py-32;
+}
+
+.section-padding-xl {
+  @apply py-28 sm:py-32 md:py-36 lg:py-40;
+}
+
+/* ============================================================================
+   BORDER & OUTLINE UTILITIES
+   ============================================================================ */
+
+.border-soft {
+  @apply border border-neutral-200 dark:border-neutral-700;
+}
+
+.border-medium {
+  @apply border-2 border-neutral-300 dark:border-neutral-600;
+}
+
+.border-strong {
+  @apply border-4 border-olive-600;
+}
+
+.outline-smooth {
+  @apply outline-2 outline-offset-2 outline-olive-600;
+}
+
+/* ============================================================================
+   SHADOW UTILITIES
+   ============================================================================ */
+
+.shadow-soft {
+  @apply shadow-sm;
+}
+
+.shadow-medium {
+  @apply shadow-md;
+}
+
+.shadow-heavy {
+  @apply shadow-lg;
+}
+
+.shadow-extreme {
+  @apply shadow-2xl;
+}
+
+.shadow-glow {
+  @apply shadow-lg shadow-olive-600/20;
+}
+
+.shadow-glow-gold {
+  @apply shadow-lg shadow-wheat-600/20;
+}
+
+/* ============================================================================
+   BACKDROP & BLUR UTILITIES
+   ============================================================================ */
+
+.glass-soft {
+  @apply bg-white/50 backdrop-blur-sm border border-neutral-200/50;
+}
+
+.glass-medium {
+  @apply bg-white/60 backdrop-blur-md border border-neutral-200/60;
+}
+
+.glass-heavy {
+  @apply bg-white/80 backdrop-blur-lg border border-neutral-200/80;
+}
+
+/* ============================================================================
+   OPACITY & VISIBILITY
+   ============================================================================ */
+
+.opacity-disabled {
+  @apply opacity-50 pointer-events-none;
+}
+
+.opacity-hover {
+  @apply transition-opacity duration-300 hover:opacity-100;
+}
+
+/* ============================================================================
+   TYPOGRAPHY UTILITIES
+   ============================================================================ */
+
+.font-heading {
+  @apply font-cairo;
+}
+
+.font-body {
+  @apply font-tajawal;
+}
+
+.font-display {
+  @apply font-amiri;
+}
+
+.text-heading-1 {
+  @apply text-4xl sm:text-5xl lg:text-6xl font-bold font-cairo;
+}
+
+.text-heading-2 {
+  @apply text-3xl sm:text-4xl font-bold font-cairo;
+}
+
+.text-heading-3 {
+  @apply text-2xl sm:text-3xl font-bold font-cairo;
+}
+
+.text-body {
+  @apply text-base font-body leading-relaxed;
+}
+
+.text-small {
+  @apply text-sm font-body;
+}
+
+/* ============================================================================
+   TRANSITION & ANIMATION UTILITIES
+   ============================================================================ */
+
+.transition-smooth {
+  @apply transition-all duration-300 ease-in-out;
+}
+
+.transition-fast {
+  @apply transition-all duration-150 ease-in-out;
+}
+
+.transition-slow {
+  @apply transition-all duration-500 ease-in-out;
+}
+
+.group-hover\:translate-y-1:group-hover {
+  @apply -translate-y-1;
+}
+
+/* ============================================================================
+   INTERACTIVE ELEMENTS
+   ============================================================================ */
+
+.btn-base {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg font-semibold transition-smooth focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-600 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-primary {
+  @apply btn-base bg-olive-600 text-white hover:bg-olive-700 active:scale-95;
+}
+
+.btn-secondary {
+  @apply btn-base bg-neutral-100 text-olive-700 hover:bg-neutral-200 dark:bg-neutral-800 dark:text-neutral-100;
+}
+
+.btn-outline {
+  @apply btn-base border-2 border-olive-600 text-olive-600 hover:bg-olive-50 dark:hover:bg-olive-900/20;
+}
+
+.btn-ghost {
+  @apply btn-base text-olive-600 hover:bg-olive-50 dark:text-neutral-200 dark:hover:bg-neutral-800;
+}
+
+/* ============================================================================
+   LINK UTILITIES
+   ============================================================================ */
+
+.link-primary {
+  @apply text-olive-600 hover:text-olive-700 transition-colors underline;
+}
+
+.link-subtle {
+  @apply text-olive-600 hover:text-olive-700 transition-colors;
+}
+
+/* ============================================================================
+   FORM ELEMENTS
+   ============================================================================ */
+
+.input-base {
+  @apply w-full px-4 py-3 rounded-lg border-2 border-neutral-300 bg-white dark:bg-neutral-900 text-text-primary dark:text-neutral-100 transition-colors focus:outline-none focus:border-olive-600 focus:ring-2 focus:ring-olive-600/20;
+}
+
+.input-sm {
+  @apply text-sm px-3 py-2;
+}
+
+.input-lg {
+  @apply text-lg px-5 py-4;
+}
+
+/* ============================================================================
+   BADGE UTILITIES
+   ============================================================================ */
+
+.badge {
+  @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-sm font-semibold;
+}
+
+.badge-primary {
+  @apply badge bg-olive-100 text-olive-800 dark:bg-olive-900/30 dark:text-olive-300;
+}
+
+.badge-success {
+  @apply badge bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300;
+}
+
+.badge-warning {
+  @apply badge bg-yellow-100 text-yellow-800 dark:bg-yellow-900/30 dark:text-yellow-300;
+}
+
+.badge-danger {
+  @apply badge bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-300;
+}
+
+/* ============================================================================
+   RESPONSIVE DISPLAY UTILITIES
+   ============================================================================ */
+
+.mobile-only {
+  @apply block laptop:hidden;
+}
+
+.tablet-only {
+  @apply hidden tablet:block laptop:hidden;
+}
+
+.desktop-only {
+  @apply hidden laptop:block;
+}
+
+.mobile-hide {
+  @apply hidden tablet:block;
+}
+
+/* ============================================================================
+   ACCESSIBILITY UTILITIES
+   ============================================================================ */
+
+.focus-ring {
+  @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-600;
+}
+
+.sr-only {
+  @apply absolute w-px h-px p-0 -m-px overflow-hidden whitespace-nowrap border-0;
+}
+
+/* ============================================================================
+   RESPONSIVE TEXT SIZES
+   ============================================================================ */
+
+@layer utilities {
+  .text-responsive {
+    @apply text-base sm:text-lg md:text-xl lg:text-2xl;
+  }
+
+  .text-responsive-lg {
+    @apply text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl;
+  }
+
+  .text-responsive-xl {
+    @apply text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl;
+  }
+}
+
+/* ============================================================================
+   LAYOUT HELPERS
+   ============================================================================ */
+
+.full-height {
+  @apply h-screen;
+}
+
+.full-width {
+  @apply w-screen;
+}
+
+/* ============================================================================
+   OVERFLOW UTILITIES
+   ============================================================================ */
+
+.truncate-1 {
+  @apply overflow-hidden text-ellipsis whitespace-nowrap;
+}
+
+.truncate-2 {
+  @apply line-clamp-2;
+}
+
+.truncate-3 {
+  @apply line-clamp-3;
+}
+
+.truncate-4 {
+  @apply line-clamp-4;
+}

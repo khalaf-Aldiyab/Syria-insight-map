@@ -1,0 +1,265 @@
+{
+  "governorates": [
+    {
+      "id": "damascus",
+      "name": "دمشق",
+      "nameEn": "Damascus",
+      "population": 1754000,
+      "area": 105,
+      "developmentIndex": 78.5,
+      "unemployment": 12.3,
+      "povertyIndex": 15.2,
+      "opportunityDensity": 82.4,
+      "coordinates": { "lat": 33.5138, "lng": 36.2765 },
+      "coverImage": "/images/governorate-covers/damascus.svg",
+      "resources": [
+        {
+          "id": "res1",
+          "name": "خدمات مالية",
+          "nameEn": "Financial Services",
+          "weight": 85,
+          "opportunities": 23,
+          "icon": "building"
+        },
+        {
+          "id": "res2",
+          "name": "تكنولوجيا",
+          "nameEn": "Technology",
+          "weight": 72,
+          "opportunities": 18,
+          "icon": "cpu"
+        },
+        {
+          "id": "res3",
+          "name": "سياحة",
+          "nameEn": "Tourism",
+          "weight": 68,
+          "opportunities": 15,
+          "icon": "palmtree"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "opp1",
+          "title": "مركز تكنولوجيا مالية",
+          "titleEn": "Fintech Hub",
+          "description": "إنشاء مركز متكامل للتكنولوجيا المالية يخدم المنطقة",
+          "roi": 24.5,
+          "risk": "Low",
+          "capitalMin": 50000,
+          "capitalMax": 200000,
+          "sector": "Tech",
+          "breakEvenMonths": 18,
+          "employmentImpact": 45,
+          "tags": ["تكنولوجيا", "خدمات مالية", "ابتكار"]
+        },
+        {
+          "id": "opp2",
+          "title": "منصة تعليم إلكترونية",
+          "titleEn": "E-Learning Platform",
+          "description": "منصة تعليم رقمية متطورة لجميع المستويات",
+          "roi": 18.2,
+          "risk": "Low",
+          "capitalMin": 30000,
+          "capitalMax": 100000,
+          "sector": "Tech",
+          "breakEvenMonths": 15,
+          "employmentImpact": 25,
+          "tags": ["تعليم", "تكنولوجيا", "ابتكار"]
+        }
+      ],
+      "swot": {
+        "strengths": ["موقع استراتيجي", "قوة عاملة متعلمة", "بنية تحتية متطورة"],
+        "weaknesses": ["منافسة عالية", "محدودية الأراضي"],
+        "opportunities": ["شركات تقنية ناشئة", "سياحة ثقافية", "خدمات مالية"],
+        "threats": ["تغييرات تنظيمية", "تقلبات اقتصادية"]
+      },
+      "insights": [
+        "أعلى معدل تعليم في سوريا (94%)",
+        "مركز الأعمال الرئيسي مع 60% من الشركات",
+        "نمو قطاع التكنولوجيا بنسبة 35% سنوياً"
+      ]
+    },
+    {
+      "id": "aleppo",
+      "name": "حلب",
+      "nameEn": "Aleppo",
+      "population": 2132100,
+      "area": 18500,
+      "developmentIndex": 65.2,
+      "unemployment": 18.7,
+      "povertyIndex": 28.5,
+      "opportunityDensity": 71.3,
+      "coordinates": { "lat": 36.2021, "lng": 37.1343 },
+      "coverImage": "/images/governorate-covers/aleppo.svg",
+      "resources": [
+        {
+          "id": "res4",
+          "name": "زراعة",
+          "nameEn": "Agriculture",
+          "weight": 78,
+          "opportunities": 31
+        },
+        {
+          "id": "res5",
+          "name": "صناعة",
+          "nameEn": "Manufacturing",
+          "weight": 82,
+          "opportunities": 27
+        },
+        {
+          "id": "res6",
+          "name": "تجارة",
+          "nameEn": "Trade",
+          "weight": 75,
+          "opportunities": 22
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "opp3",
+          "title": "مصنع معالجة زيتون",
+          "titleEn": "Olive Processing Plant",
+          "description": "منشأة حديثة لإنتاج زيت الزيتون والمنتجات المشتقة",
+          "roi": 32.1,
+          "risk": "Medium",
+          "capitalMin": 75000,
+          "capitalMax": 300000,
+          "sector": "Agriculture",
+          "breakEvenMonths": 20,
+          "employmentImpact": 120,
+          "tags": ["زراعة", "تصنيع غذائي", "تصدير"]
+        }
+      ],
+      "swot": {
+        "strengths": ["تاريخ صناعي عريق", "أراضي زراعية خصبة", "طرق تجارية"],
+        "weaknesses": ["أضرار بنية تحتية", "نقص العمالة الماهرة"],
+        "opportunities": ["إعادة الإعمار", "أسواق تصدير", "تصنيع زراعي"],
+        "threats": ["تحديات سلسلة التوريد", "منافسة"]
+      },
+      "insights": [
+        "أكبر قطاع صناعي مع 45% من المصانع",
+        "إنتاج 70% من زيت الزيتون السوري",
+        "فرص إعادة إعمار بقيمة 2.5 مليار دولار"
+      ]
+    },
+    {
+      "id": "homs",
+      "name": "حمص",
+      "nameEn": "Homs",
+      "population": 1267000,
+      "area": 42226,
+      "developmentIndex": 58.9,
+      "unemployment": 22.1,
+      "povertyIndex": 35.7,
+      "opportunityDensity": 64.8,
+      "coordinates": { "lat": 34.7333, "lng": 36.7167 },
+      "coverImage": "/images/governorate-covers/homs.svg",
+      "resources": [
+        {
+          "id": "res7",
+          "name": "طاقة",
+          "nameEn": "Energy",
+          "weight": 88,
+          "opportunities": 19
+        },
+        {
+          "id": "res8",
+          "name": "صناعة",
+          "nameEn": "Manufacturing",
+          "weight": 71,
+          "opportunities": 16
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "opp4",
+          "title": "محطة طاقة شمسية",
+          "titleEn": "Solar Energy Farm",
+          "roi": 28.7,
+          "risk": "Low",
+          "capitalMin": 150000,
+          "capitalMax": 1000000,
+          "sector": "Energy",
+          "breakEvenMonths": 36,
+          "employmentImpact": 80,
+          "tags": ["طاقة متجددة", "مستدام"]
+        }
+      ],
+      "swot": {
+        "strengths": ["موقع استراتيجي", "موارد طاقة", "توفر أراضي"],
+        "weaknesses": ["احتياجات بنية تحتية", "خدمات محدودة"],
+        "opportunities": ["طاقة متجددة", "مركز لوجستي"],
+        "threats": ["فجوات تمويل", "خبرة تقنية"]
+      },
+      "insights": [
+        "أعلى إمكانيات الطاقة الشمسية (4.5 كيلوواط/م²)",
+        "موقع مركزي متميز للوجستيات",
+        "احتياجات إعادة إعمار بنية تحتية"
+      ]
+    },
+    {
+      "id": "latakia",
+      "name": "اللاذقية",
+      "nameEn": "Latakia",
+      "population": 1312000,
+      "area": 2297,
+      "developmentIndex": 71.4,
+      "unemployment": 14.8,
+      "povertyIndex": 19.3,
+      "opportunityDensity": 76.2,
+      "coordinates": { "lat": 35.5167, "lng": 35.7833 },
+      "coverImage": "/images/governorate-covers/latakia.svg",
+      "resources": [
+        {
+          "id": "res9",
+          "name": "سياحة",
+          "nameEn": "Tourism",
+          "weight": 91,
+          "opportunities": 28
+        },
+        {
+          "id": "res10",
+          "name": "نقل بحري",
+          "nameEn": "Maritime",
+          "weight": 84,
+          "opportunities": 14
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "opp5",
+          "title": "منتجع ساحلي صديق للبيئة",
+          "titleEn": "Eco-Coastal Resort",
+          "roi": 21.4,
+          "risk": "Medium",
+          "capitalMin": 200000,
+          "capitalMax": 800000,
+          "sector": "Tourism",
+          "breakEvenMonths": 30,
+          "employmentImpact": 200,
+          "tags": ["سياحة", "استدام", "ساحل"]
+        }
+      ],
+      "swot": {
+        "strengths": ["موقع ساحلي فريد", "تاريخ سياحي عريق", "مناخ معتدل"],
+        "weaknesses": ["بنية سياحية محدودة", "نقص الكوادر المدربة"],
+        "opportunities": ["سياحة حقيقية", "منتجعات فاخرة", "نقل بحري"],
+        "threats": ["منافسة إقليمية", "تغييرات مناخية"]
+      },
+      "insights": [
+        "وجهة سياحية ساحلية بامتياز",
+        "ميناء حديث مع إمكانيات تصدير",
+        "نمو قطاع الفنادق والضيافة بنسبة 25%"
+      ]
+    }
+  ],
+  "metrics": {
+    "totalPopulation": 6465100,
+    "totalOpportunities": 342,
+    "averageROI": 23.8,
+    "activeInvestments": 89,
+    "totalGovernorates": 14,
+    "growthRate": 5.2
+  }
+}

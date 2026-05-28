@@ -1,0 +1,617 @@
+/* ============================================================================
+   🎨 COMPREHENSIVE UI COMPONENTS STYLING
+   ============================================================================ */
+
+/* ============================================================================
+   TYPOGRAPHY SCALE
+   ============================================================================ */
+
+body {
+  background: linear-gradient(to bottom, #FFFEF9, #F9F7F0);
+  color: #2a2f3e;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(to bottom, #0f1419, #1a1f2e);
+    color: #f0f0f0;
+  }
+}
+
+/* ============================================================================
+   MAIN SECTIONS
+   ============================================================================ */
+
+section {
+  position: relative;
+  overflow: hidden;
+}
+
+/* ============================================================================
+   HERO SECTION STYLES
+   ============================================================================ */
+
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(245, 247, 240, 0.5), rgba(200, 208, 168, 0.1));
+  position: relative;
+  overflow: hidden;
+}
+
+@media (prefers-color-scheme: dark) {
+  .hero-section {
+    background: linear-gradient(135deg, rgba(15, 20, 25, 0.8), rgba(42, 47, 62, 0.5));
+  }
+}
+
+.hero-content {
+  z-index: 10;
+  position: relative;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #6B7C3F, #D68A3B, #5C4D3E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  color: #5A5F6E;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+@media (prefers-color-scheme: dark) {
+  .hero-subtitle {
+    color: #d0d0d0;
+  }
+}
+
+/* ============================================================================
+   CARD COMPONENTS
+   ============================================================================ */
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 8px rgba(107, 124, 63, 0.12);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #e0e0e0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .card {
+    background: #1a1f2e;
+    border-color: #2a2f3e;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(107, 124, 63, 0.18);
+}
+
+.card-header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f5f7f0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .card-header {
+    border-bottom-color: #2a2f3e;
+  }
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #3A4D1A;
+  margin: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .card-title {
+    color: #f0f0f0;
+  }
+}
+
+.card-description {
+  font-size: 0.95rem;
+  color: #5A5F6E;
+  line-height: 1.6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .card-description {
+    color: #b0b0b0;
+  }
+}
+
+/* ============================================================================
+   FEATURE CARDS
+   ============================================================================ */
+
+.feature-card {
+  background: linear-gradient(135deg, white 0%, #F5F7F0 100%);
+  border: 1px solid #C4D0A8;
+  border-radius: 16px;
+  padding: 2.5rem;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+@media (prefers-color-scheme: dark) {
+  .feature-card {
+    background: linear-gradient(135deg, #1a1f2e 0%, #242a3a 100%);
+    border-color: #2a3f2e;
+  }
+}
+
+.feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(107, 124, 63, 0.1), transparent);
+  border-radius: 50%;
+  transform: translate(50px, -50px);
+}
+
+.feature-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 16px 32px rgba(107, 124, 63, 0.2);
+  border-color: #D68A3B;
+}
+
+.feature-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f5f7f0, #e8ebe0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  color: #6B7C3F;
+}
+
+@media (prefers-color-scheme: dark) {
+  .feature-icon {
+    background: linear-gradient(135deg, #2a2f3e, #3a3f4e);
+    color: #8B9C5F;
+  }
+}
+
+.feature-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+/* ============================================================================
+   BUTTON STYLES
+   ============================================================================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #6B7C3F 0%, #5A6D2F 100%);
+  color: white;
+  border: 2px solid #6B7C3F;
+  box-shadow: 0 4px 12px rgba(107, 124, 63, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(107, 124, 63, 0.4);
+  background: linear-gradient(135deg, #5A6D2F 0%, #4A5D23 100%);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: white;
+  color: #6B7C3F;
+  border: 2px solid #6B7C3F;
+}
+
+@media (prefers-color-scheme: dark) {
+  .btn-secondary {
+    background: #1a1f2e;
+    color: #8B9C5F;
+    border-color: #8B9C5F;
+  }
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #F5F7F0;
+  transform: translateY(-2px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .btn-secondary:hover:not(:disabled) {
+    background: #2a2f3e;
+  }
+}
+
+.btn-outline {
+  background: transparent;
+  color: #D68A3B;
+  border: 2px solid #D68A3B;
+}
+
+.btn-outline:hover:not(:disabled) {
+  background: #FFFBF4;
+  transform: translateY(-2px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .btn-outline:hover:not(:disabled) {
+    background: #2a2f3e;
+  }
+}
+
+.btn-large {
+  padding: 1.125rem 2.25rem;
+  font-size: 1.125rem;
+}
+
+.btn-small {
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+}
+
+/* ============================================================================
+   GRID LAYOUTS
+   ============================================================================ */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* ============================================================================
+   STATS SECTION
+   ============================================================================ */
+
+.stat-card {
+  text-align: center;
+  padding: 2rem;
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #6B7C3F, #D68A3B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #5A5F6E;
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  .stat-label {
+    color: #b0b0b0;
+  }
+}
+
+/* ============================================================================
+   TESTIMONIAL CARDS
+   ============================================================================ */
+
+.testimonial-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 8px rgba(107, 124, 63, 0.08);
+  border-left: 4px solid #D68A3B;
+}
+
+@media (prefers-color-scheme: dark) {
+  .testimonial-card {
+    background: #1a1f2e;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.testimonial-text {
+  font-style: italic;
+  color: #5A5F6E;
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+@media (prefers-color-scheme: dark) {
+  .testimonial-text {
+    color: #b0b0b0;
+  }
+}
+
+.testimonial-author {
+  font-weight: 600;
+  color: #3A4D1A;
+}
+
+@media (prefers-color-scheme: dark) {
+  .testimonial-author {
+    color: #f0f0f0;
+  }
+}
+
+/* ============================================================================
+   DIVIDER STYLES
+   ============================================================================ */
+
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #D68A3B, transparent);
+  margin: 2rem 0;
+}
+
+/* ============================================================================
+   BADGES & TAGS
+   ============================================================================ */
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.badge-primary {
+  background: #E8EBE0;
+  color: #6B7C3F;
+}
+
+@media (prefers-color-scheme: dark) {
+  .badge-primary {
+    background: #2a3f2e;
+    color: #8B9C5F;
+  }
+}
+
+.badge-success {
+  background: #D1FAE5;
+  color: #059669;
+}
+
+@media (prefers-color-scheme: dark) {
+  .badge-success {
+    background: #064e3b;
+    color: #6ee7b7;
+  }
+}
+
+.badge-warning {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+@media (prefers-color-scheme: dark) {
+  .badge-warning {
+    background: #78350f;
+    color: #fcd34d;
+  }
+}
+
+.badge-danger {
+  background: #FCE7E4;
+  color: #B82F2F;
+}
+
+@media (prefers-color-scheme: dark) {
+  .badge-danger {
+    background: #7f1d1d;
+    color: #fca5a5;
+  }
+}
+
+/* ============================================================================
+   FORMS & INPUTS
+   ============================================================================ */
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #3A4D1A;
+}
+
+@media (prefers-color-scheme: dark) {
+  .form-label {
+    color: #f0f0f0;
+  }
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+  width: 100%;
+  padding: 0.875rem;
+  border: 2px solid #C4D0A8;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: white;
+  color: #2a2f3e;
+  transition: all 0.3s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .form-input,
+  .form-textarea,
+  .form-select {
+    background: #1a1f2e;
+    color: #f0f0f0;
+    border-color: #2a3f2e;
+  }
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #6B7C3F;
+  box-shadow: 0 0 0 3px rgba(107, 124, 63, 0.1);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ============================================================================
+   LISTS
+   ============================================================================ */
+
+.list-unstyled {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list-item {
+  padding: 0.75rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.list-item::before {
+  content: '✓';
+  color: #059669;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+/* ============================================================================
+   SPACING & LAYOUT
+   ============================================================================ */
+
+.space-y-4 > * + * {
+  margin-top: 1rem;
+}
+
+.space-y-6 > * + * {
+  margin-top: 1.5rem;
+}
+
+.space-y-8 > * + * {
+  margin-top: 2rem;
+}
+
+/* ============================================================================
+   ANIMATION & TRANSITION HELPERS
+   ============================================================================ */
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-slide-in {
+  animation: slideInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.animate-pulse {
+  animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
